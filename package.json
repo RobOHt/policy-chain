@@ -1,0 +1,30 @@
+{
+  "name": "policy-chain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-graph knowledge retrieval, missing-answer abstention, and bind-time E&O pre-check on official FSRA Ontario auto insurance wordings and July 1, 2026 reforms.",
+  "scripts": {
+    "dev": "vite --port 5197",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4197",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "eval": "tsx eval/run-eval.ts",
+    "mcp": "tsx mcp/server.ts"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
