@@ -55,7 +55,7 @@ End-to-end acceptance tests were executed against the live deployed site in desk
 
 ## Honest limits
 
-- **Public Ontario Auto only:** The corpus covers 18 official FSRA Ontario personal auto documents (22 structured clauses and 22 typed dependency edges). Carrier-specific private underwriting manuals, homeowners/property wordings (e.g., flood-zone maps and overland water), commercial lines, and non-Ontario provinces are outside scope and trigger abstention.
+- **Public Ontario Auto only:** The corpus covers 18 official FSRA Ontario personal auto documents (31 structured clauses and 23 typed dependency edges). Carrier-specific private underwriting manuals, homeowners/property wordings (e.g., flood-zone maps and overland water), commercial lines, and non-Ontario provinces are outside scope and trigger abstention.
 - **Deterministic core:** Routing, graph traversal, abstention gating, and E&O rule checks run deterministically in TypeScript so anyone can inspect every trace in the browser with zero API keys. In production, a fast classifier (such as JEV or a trained router) sits in front of the same typed dependency graph and passes the pruned clause chain to an LLM generator.
 
 ## Local commands
