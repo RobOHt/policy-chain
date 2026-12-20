@@ -29,10 +29,10 @@ export const QUESTION_PRESETS: QuestionPreset[] = [
     label: 'July 1, 2026 SABS: Is Income Replacement Automatic?',
     category: 'July 1, 2026 SABS Reform',
     question:
-      'Does a brand-new Ontario auto policy include Income Replacement and Non-Earner Accident Benefits automatically? Try flipping the policy date before vs. after July 1, 2026.',
+      'Does a brand-new Ontario auto policy include Income Replacement and Non-Earner Accident Benefits automatically?',
     defaultPolicyDate: '2026-09-15',
     whyHardForNaiveRag:
-      'OAP 1 (07-2026) s. 4.1.1 only names Medical, Rehab, and Attendant Care — it never contains the words "Income Replacement", so BM25 pulls the pre-July 2026 rule!',
+      'OAP 1 (07-2026) s. 4.1.1 only names Medical, Rehab, and Attendant Care — it never contains the words "Income Replacement", so BM25 pulls the pre-July 2026 rule! Try flipping the Policy Effective Date picker between May 2026 and Sep 2026.',
   },
   {
     id: 'q-sabs-2026-passenger',
@@ -69,10 +69,10 @@ export const QUESTION_PRESETS: QuestionPreset[] = [
     label: '2026 vs 2027 Statutory Tort Deductible + OPCF 48',
     category: '2026 vs 2027 Indexation',
     question:
-      'What is the Ontario statutory non-pecuniary tort deductible and vanishing threshold, and which endorsement offsets it? Flip policy date between 2026 and 2027.',
+      'What is the Ontario statutory non-pecuniary tort deductible and vanishing threshold, and which endorsement offsets it?',
     defaultPolicyDate: '2027-01-15',
     whyHardForNaiveRag:
-      '2026 ($47,913.01 / $159,708.71 at 2.4%) and 2027 ($49,398.31 / $164,659.68 at 3.1%) share identical vocabulary; without effective-date filtering, BM25 mixes the years.',
+      '2026 ($47,913.01 / $159,708.71 at 2.4%) and 2027 ($49,398.31 / $164,659.68 at 3.1%) share identical vocabulary; without effective-date filtering, BM25 mixes the years. Try flipping the Policy Effective Date picker between Sep 2026 and Jan 2027.',
   },
   {
     id: 'q-doordash-vs-uber',
